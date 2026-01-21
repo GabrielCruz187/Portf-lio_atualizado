@@ -9,9 +9,9 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-mono" });
 
 export const metadata: Metadata = {
-  title: "Desenvolvedor Full Stack JavaScript | Portfólio",
+  title: "Dev Cruz",
   description:
-    "Desenvolvedor Full Stack JavaScript e TypeScript. Especialista em React, Next.js, Node.js. Transformo ideias em aplicações reais, escaláveis e prontas para produção.",
+    "Desenvolvedor Full Stack. Especialista em React, Next.js, Node.js. Transformo ideias em aplicações reais, escaláveis e prontas para produção.",
   keywords: [
     "Full Stack",
     "JavaScript",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
       "Transformo ideias em aplicações reais, escaláveis e prontas para produção.",
     type: "website",
   },
-    generator: 'v0.app'
+    generator: ''
 };
 
 export const viewport: Viewport = {

@@ -117,7 +117,7 @@ export function HeroSection() {
                 <span className="sr-only">GitHub</span>
               </motion.a>
               <motion.a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/in/gabrielsilvacruz/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-3 glass rounded-full hover:bg-primary/10 transition-colors"

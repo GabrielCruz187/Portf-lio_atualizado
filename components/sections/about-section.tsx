@@ -86,7 +86,7 @@ export function AboutSection() {
               >
                 <span className="text-2xl">📍</span>
                 <span className="text-sm text-muted-foreground">
-                  Passo Fundo – RS | Disponível para mudança
+                  Constantina – RS | Disponível para mudança
                 </span>
               </motion.div>
             </motion.div>

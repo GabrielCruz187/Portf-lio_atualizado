@@ -9,21 +9,21 @@ const contactLinks = [
   {
     name: "LinkedIn",
     icon: Linkedin,
-    href: "https://linkedin.com",
+    href: "https://www.linkedin.com/in/gabrielsilvacruz/",
     color: "hover:bg-blue-500/20 hover:border-blue-500/50",
     description: "Conecte-se comigo",
   },
   {
     name: "GitHub",
     icon: Github,
-    href: "https://github.com",
+    href: "https://github.com/GabrielCruz187",
     color: "hover:bg-gray-500/20 hover:border-gray-500/50",
     description: "Veja meus projetos",
   },
   {
     name: "WhatsApp",
     icon: MessageCircle,
-    href: "https://wa.me/5500000000000",
+    href: "https://wa.me/54981489610",
     color: "hover:bg-green-500/20 hover:border-green-500/50",
     description: "Envie uma mensagem",
   },
@@ -53,8 +53,8 @@ export function ContactSection() {
               <span className="gradient-text">trabalhar juntos</span>
             </h2>
             <p className="text-muted-foreground text-lg max-w-2xl mx-auto leading-relaxed">
-              Estou aberto a oportunidades como Desenvolvedor Full Stack
-              JavaScript (Pleno). Disponível para atuação presencial ou híbrida.
+              Estou aberto a oportunidades como Desenvolvedor Full Stack.
+               Disponível para atuação presencial ou híbrida.
             </p>
           </motion.div>
 
@@ -72,7 +72,7 @@ export function ContactSection() {
                 className="flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-sm"
               >
                 <MapPin className="h-4 w-4 text-primary" />
-                <span>Passo Fundo – RS</span>
+                <span>Constantina – RS</span>
               </motion.div>
               <motion.div
                 whileHover={{ scale: 1.05 }}
@@ -124,7 +124,7 @@ export function ContactSection() {
               >
                 <a href="mailto:contato@exemplo.com">
                   <Mail className="mr-2 h-5 w-5 group-hover:scale-110 transition-transform" />
-                  contato@exemplo.com
+                  gabi_cruzzzzz10@outlook.com
                 </a>
               </Button>
             </motion.div>

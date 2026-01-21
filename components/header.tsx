@@ -73,11 +73,7 @@ export function Header() {
               <Button
                 variant="ghost"
                 size="icon"
-                onClick={() => {
-                  const newTheme = resolvedTheme === "dark" ? "light" : "dark";
-                  console.log("[v0] Theme toggle clicked. Current:", resolvedTheme, "Setting to:", newTheme);
-                  setTheme(newTheme);
-                }}
+                onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
                 className="rounded-full"
               >
                 <Sun className="h-5 w-5 rotate-0 scale-100 transition-all dark:-rotate-90 dark:scale-0" />

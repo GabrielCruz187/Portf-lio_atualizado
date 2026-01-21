@@ -1,50 +1,45 @@
 "use client";
 
 import { motion, useInView } from "framer-motion";
-import { useRef } from "react";
+import { useRef, useState } from "react";
 import { ExternalLink, Github, ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import Image from "next/image";
+import { ProjectImage } from "@/components/project-image";
 
 const projects = [
   {
-    title: "Dashboard Analytics",
+    title: "Turbo Luck",
     description:
-      "Painel administrativo completo com visualização de dados em tempo real, gráficos interativos e relatórios automatizados. Desenvolvido com foco em performance e UX.",
-    image: "/projects/dashboard.jpg",
-    tech: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "Recharts"],
-    github: "#",
-    demo: "#",
+      "Aplicacao web desenvolvida com Next.js e TypeScript, organizada de forma modular com componentes, contextos e logica interativa pensando na experiencia do usuario. Demonstra dominio de tecnologias modernas de frontend, estrutura de estados compartilhados com React Context e deploy seguro em Vercel.",
+    image: "/images/turbo luck.png",
+    tech: ["Next.js", "TypeScript", "React Context", "Vercel"],
+    github: "https://github.com/GabrielCruz187/turbo_luck",
+    demo: "https://turbo-luck.vercel.app/",
     featured: true,
+    isLongImage: true,
   },
   {
-    title: "E-commerce Platform",
+    title: "Catálago de Carros e painel administrativo",
     description:
-      "Plataforma de e-commerce escalável com gestão de produtos, carrinho de compras, integração com gateways de pagamento e painel administrativo.",
-    image: "/projects/ecommerce.jpg",
-    tech: ["React", "Node.js", "MongoDB", "Stripe", "Redis"],
-    github: "#",
-    demo: "#",
+      "Plataforma web fullstack desenvolvida com Node.js no backend e React/TypeScript no frontend, organizada em camadas e com deploy continuo no Vercel. Conta com listagem de carros, interfaces de usuario dinamicas e integracao de APIs para comercio online de veiculos.",
+    image: "/images/loja de carros.png",
+    tech: ["React", "TypeScript", "Node.js", "API REST", "Vercel"],
+    github: "https://github.com/GabrielCruz187/site_loja_de_carro",
+    demo: "https://site-loja-de-carro.vercel.app/",
     featured: true,
+    isLongImage: false,
   },
   {
-    title: "SaaS Management Tool",
+    title: "SaaS Barbearia",
     description:
-      "Sistema SaaS para gestão empresarial com multi-tenancy, autenticação robusta, controle de permissões e integrações com APIs externas.",
-    image: "/projects/saas.jpg",
-    tech: ["Next.js", "TypeScript", "Firebase", "Tailwind CSS"],
-    github: "#",
-    demo: "#",
-    featured: false,
-  },
-  {
-    title: "Real-time Chat App",
-    description:
-      "Aplicação de chat em tempo real com salas, mensagens privadas, notificações push e sincronização entre dispositivos.",
-    image: "/projects/chat.jpg",
-    tech: ["React", "Node.js", "Socket.io", "MongoDB"],
-    github: "#",
-    demo: "#",
-    featured: false,
+      "Sistema web desenvolvido em Next.js e TypeScript, criado como um produto SaaS em uso por cliente real. Possui arquitetura escalavel, estilizacao avancada com SASS e Tailwind CSS, foco em performance e base solida para expansao comercial.",
+    image: "/images/barber spin.png",
+    tech: ["Next.js", "TypeScript", "SASS", "Tailwind CSS", "MongoDB", "Prisma"],
+    github: "https://github.com/GabrielCruz187/sass-barbearia",
+    demo: "https://premio-barber.vercel.app/",
+    featured: true,
+    isLongImage: false,
   },
 ];
 
@@ -90,57 +85,14 @@ export function ProjectsSection() {
                   project.featured ? "md:col-span-1" : ""
                 }`}
               >
-                {/* Project Image Placeholder */}
-                <div className="relative h-48 bg-gradient-to-br from-primary/20 to-accent/20 overflow-hidden">
-                  <div className="absolute inset-0 flex items-center justify-center">
-                    <motion.div
-                      className="text-6xl opacity-30"
-                      animate={{ rotate: [0, 5, -5, 0] }}
-                      transition={{
-                        duration: 4,
-                        repeat: Number.POSITIVE_INFINITY,
-                      }}
-                    >
-                      {"</>"}
-                    </motion.div>
-                  </div>
-                  {/* Hover overlay */}
-                  <motion.div
-                    className="absolute inset-0 bg-primary/80 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-                    initial={false}
-                  >
-                    <div className="flex gap-4">
-                      <Button
-                        size="icon"
-                        variant="secondary"
-                        className="rounded-full"
-                        asChild
-                      >
-                        <a
-                          href={project.github}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                        >
-                          <Github className="h-5 w-5" />
-                        </a>
-                      </Button>
-                      <Button
-                        size="icon"
-                        variant="secondary"
-                        className="rounded-full"
-                        asChild
-                      >
-                        <a
-                          href={project.demo}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                        >
-                          <ExternalLink className="h-5 w-5" />
-                        </a>
-                      </Button>
-                    </div>
-                  </motion.div>
-                </div>
+                {/* Project Image with Scroll Animation */}
+                <ProjectImage 
+                  src={project.image} 
+                  alt={project.title} 
+                  isLongImage={project.isLongImage}
+                  github={project.github}
+                  demo={project.demo}
+                />
 
                 {/* Content */}
                 <div className="p-6">
@@ -178,7 +130,7 @@ export function ProjectsSection() {
             className="text-center mt-12"
           >
             <Button variant="outline" size="lg" className="group bg-transparent" asChild>
-              <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+              <a href="https://github.com/GabrielCruz187" target="_blank" rel="noopener noreferrer">
                 Ver mais no GitHub
                 <Github className="ml-2 h-4 w-4 group-hover:scale-110 transition-transform" />
               </a>
@@ -189,3 +141,4 @@ export function ProjectsSection() {
     </section>
   );
 }
+
